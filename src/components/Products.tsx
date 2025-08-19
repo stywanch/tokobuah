@@ -19,10 +19,7 @@ const Products = () => {
         setLoading(true);
         const apiUrl = "https://script.google.com/macros/s/AKfycbx7gjewwGn5_I263KU6d264-hCoaCsZrUp2b2YznquelRJ85DziZ_5iTM4Rh5tXOdUDmQ/exec";
         
-        // Bungkus pake allorigins
-        const proxyUrl = `https://api.allorigins.win/raw?url=${encodeURIComponent(apiUrl)}`;
-
-        const response = await fetch(proxyUrl);
+        const response = await fetch(apiUrl);
         
         if (!response.ok) {
           throw new Error('Failed to fetch products');
